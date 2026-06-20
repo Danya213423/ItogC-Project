@@ -1,0 +1,36 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AvaloniaApplication1.MainWindow"
+        Title="AvaloniaApplication1"
+        ExtendClientAreaToDecorationsHint="True"
+        ExtendClientAreaTitleBarHeightHint="0"
+        TransparencyLevelHint="AcrylicBlur">
+
+	<Grid ColumnDefinitions="250, *">
+
+		<Border Grid.Column="0" Background="#1A1A1A" BorderBrush="#2D2D2D" BorderThickness="0,0,1,0">
+			<StackPanel Orientation="Vertical" Spacing="8" Margin="15, 45, 15, 15">
+				<TextBlock Text="DICPETCHER" Foreground="#FFFFFF" FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,25"/>
+
+				<Button Name="BtnBlacklist"
+                 Content="BLACKLIST"
+                 Click="MenuButton_Click"
+                 HorizontalAlignment="Stretch"
+                 HorizontalContentAlignment="Center"
+                 Padding="15,12"
+                 Background="#252525"
+                 Foreground="White"/>
+				<Button Name="BtnDispatcher" Content="DISPETCHER" Click="MenuButton_Click"
+                        HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Padding="15,12"
+                        Background="#252525" Foreground="White" CornerRadius="6"/>
+
+			
+			</StackPanel>
+		</Border>
+
+		<ContentControl Grid.Column="1" Name="PageContainer" Margin="20, 45, 20, 20"/>
+	</Grid>
+</Window>
